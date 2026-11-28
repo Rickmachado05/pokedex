@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Pokédex — Consumo de APIs
 
-## Getting Started
+Projeto de estudo de React e Next.js dedicado à integração com APIs HTTP externas e à renderização de dados dinâmicos.
 
-First, run the development server:
+## Funcionalidades
+
+- Listagem de Pokémon e pesquisa por nome utilizando a [PokéAPI](https://pokeapi.co/).
+- Exibição de sprites e indicação de erro na pesquisa.
+- Página complementar de imagens de cães, utilizando a [Dog CEO API](https://dog.ceo/dog-api/), com consultas por raça.
+- Uso de estados, efeitos React e requisições assíncronas com Axios.
+
+## Tecnologias
+
+JavaScript · React · Next.js · Axios · CSS
+
+## Limitações
+
+A aplicação depende da disponibilidade das APIs e imagens externas. Trata-se de um projeto de aprendizado, não de uma enciclopédia completa ou produto oficial.
+
+Pokémon e demais recursos de terceiros pertencem aos respectivos titulares.
+
+## Executar localmente
+
+Com Node.js e npm compatíveis com as dependências instalados:
 
 ```bash
+git clone https://github.com/Rickmachado05/pokedex.git
+cd pokedex
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra o endereço informado pelo Next.js (normalmente http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Henrique Machado Souza** · [GitHub](https://github.com/Rickmachado05)
